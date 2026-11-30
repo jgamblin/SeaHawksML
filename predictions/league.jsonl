@@ -216,3 +216,12 @@
 {"away_team": "SEA", "game_id": "2026_12_SEA_SF", "home_team": "SF", "kickoff_utc": "2026-11-29T21:25:00+00:00", "margin_home": 2.14, "model_version": "20261124-5e25267d", "p_elo_home": 0.6105, "p_home": 0.5645, "p_vegas_home": 0.4543, "predicted_at": "2026-11-29T01:57:34.201439+00:00", "season": 2026, "type": "league_prediction", "week": 12}
 {"away_team": "WAS", "game_id": "2026_12_WAS_ARI", "home_team": "ARI", "kickoff_utc": "2026-11-29T21:25:00+00:00", "margin_home": -7.0, "model_version": "20261124-5e25267d", "p_elo_home": 0.4266, "p_home": 0.2978, "p_vegas_home": 0.3096, "predicted_at": "2026-11-29T01:57:34.201439+00:00", "season": 2026, "type": "league_prediction", "week": 12}
 {"away_team": "LV", "game_id": "2026_12_LV_CLE", "home_team": "CLE", "kickoff_utc": "2026-11-30T01:20:00+00:00", "margin_home": 4.1, "model_version": "20261124-5e25267d", "p_elo_home": 0.6616, "p_home": 0.6222, "p_vegas_home": 0.6768, "predicted_at": "2026-11-29T01:57:34.201439+00:00", "season": 2026, "type": "league_prediction", "week": 12}
+{"away_score": 14, "game_id": "2026_12_ATL_MIN", "home_score": 28, "margin_home": 14, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
+{"away_score": 23, "game_id": "2026_12_BAL_HOU", "home_score": 26, "margin_home": 3, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
+{"away_score": 35, "game_id": "2026_12_NE_LAC", "home_score": 10, "margin_home": -25, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
+{"away_score": 9, "game_id": "2026_12_NO_CIN", "home_score": 19, "margin_home": 10, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
+{"away_score": 34, "game_id": "2026_12_NYG_IND", "home_score": 30, "margin_home": -4, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
+{"away_score": 23, "game_id": "2026_12_NYJ_MIA", "home_score": 12, "margin_home": -11, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
+{"away_score": 17, "game_id": "2026_12_SEA_SF", "home_score": 20, "margin_home": 3, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
+{"away_score": 20, "game_id": "2026_12_TEN_JAX", "home_score": 37, "margin_home": 17, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
+{"away_score": 27, "game_id": "2026_12_WAS_ARI", "home_score": 17, "margin_home": -10, "recorded_at": "2026-11-30T00:53:26.764275+00:00", "type": "league_result"}
