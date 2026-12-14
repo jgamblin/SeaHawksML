@@ -271,3 +271,17 @@
 {"away_team": "LA", "game_id": "2026_14_LA_SF", "home_team": "SF", "kickoff_utc": "2026-12-13T21:25:00+00:00", "margin_home": 2.36, "model_version": "20261209-5e25267d", "p_elo_home": 0.6903, "p_home": 0.5712, "p_vegas_home": 0.6631, "predicted_at": "2026-12-13T01:29:13.960231+00:00", "season": 2026, "type": "league_prediction", "week": 14}
 {"away_team": "NYG", "game_id": "2026_14_NYG_SEA", "home_team": "SEA", "kickoff_utc": "2026-12-13T21:25:00+00:00", "margin_home": 9.32, "model_version": "20261209-5e25267d", "p_elo_home": 0.7654, "p_home": 0.7601, "p_vegas_home": 0.7664, "predicted_at": "2026-12-13T01:29:13.960231+00:00", "season": 2026, "type": "league_prediction", "week": 14}
 {"away_team": "BUF", "game_id": "2026_14_BUF_GB", "home_team": "GB", "kickoff_utc": "2026-12-14T01:20:00+00:00", "margin_home": -3.46, "model_version": "20261209-5e25267d", "p_elo_home": 0.3531, "p_home": 0.3964, "p_vegas_home": 0.4241, "predicted_at": "2026-12-13T01:29:13.960231+00:00", "season": 2026, "type": "league_prediction", "week": 14}
+{"away_score": 13, "game_id": "2026_14_ATL_CLE", "home_score": 27, "margin_home": 14, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 40, "game_id": "2026_14_BUF_GB", "home_score": 37, "margin_home": -3, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 29, "game_id": "2026_14_CHI_MIA", "home_score": 23, "margin_home": -6, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 24, "game_id": "2026_14_DEN_NYJ", "home_score": 22, "margin_home": -2, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 19, "game_id": "2026_14_HOU_WAS", "home_score": 22, "margin_home": 3, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 27, "game_id": "2026_14_IND_PHI", "home_score": 0, "margin_home": -27, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 20, "game_id": "2026_14_KC_CIN", "home_score": 30, "margin_home": 10, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 41, "game_id": "2026_14_LAC_LV", "home_score": 18, "margin_home": -23, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 12, "game_id": "2026_14_LA_SF", "home_score": 27, "margin_home": 15, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 35, "game_id": "2026_14_NO_CAR", "home_score": 52, "margin_home": 17, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 10, "game_id": "2026_14_NYG_SEA", "home_score": 38, "margin_home": 28, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 33, "game_id": "2026_14_TB_BAL", "home_score": 32, "margin_home": -1, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_score": 24, "game_id": "2026_14_TEN_DET", "home_score": 31, "margin_home": 7, "recorded_at": "2026-12-14T05:34:41.027361+00:00", "type": "league_result"}
+{"away_team": "PIT", "game_id": "2026_14_PIT_JAX", "home_team": "JAX", "kickoff_utc": "2026-12-15T01:15:00+00:00", "margin_home": 7.99, "model_version": "20261209-5e25267d", "p_elo_home": 0.6058, "p_home": 0.7279, "p_vegas_home": 0.6769, "predicted_at": "2026-12-14T05:34:41.027361+00:00", "season": 2026, "type": "league_prediction", "week": 14}
