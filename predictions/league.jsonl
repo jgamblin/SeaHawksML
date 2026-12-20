@@ -304,3 +304,11 @@
 {"away_score": 25, "game_id": "2026_15_SEA_PHI", "home_score": 17, "margin_home": -8, "recorded_at": "2026-12-20T02:17:04.332074+00:00", "type": "league_result"}
 {"away_team": "DET", "game_id": "2026_15_DET_MIN", "home_team": "MIN", "kickoff_utc": "2026-12-21T01:20:00+00:00", "margin_home": -2.46, "model_version": "20261216-5e25267d", "p_elo_home": 0.5584, "p_home": 0.4259, "p_vegas_home": 0.6347, "predicted_at": "2026-12-20T02:17:04.332074+00:00", "season": 2026, "type": "league_prediction", "week": 15}
 {"away_score": 28, "game_id": "2026_15_CHI_BUF", "home_score": 34, "margin_home": 6, "recorded_at": "2026-12-20T08:23:18.630643+00:00", "type": "league_result"}
+{"away_score": 22, "game_id": "2026_15_ATL_WAS", "home_score": 21, "margin_home": -1, "recorded_at": "2026-12-20T22:16:04.566966+00:00", "type": "league_result"}
+{"away_score": 13, "game_id": "2026_15_BAL_PIT", "home_score": 13, "margin_home": 0, "recorded_at": "2026-12-20T22:16:04.566966+00:00", "type": "league_result"}
+{"away_score": 20, "game_id": "2026_15_CIN_CAR", "home_score": 45, "margin_home": 25, "recorded_at": "2026-12-20T22:16:04.566966+00:00", "type": "league_result"}
+{"away_score": 13, "game_id": "2026_15_CLE_NYG", "home_score": 21, "margin_home": 8, "recorded_at": "2026-12-20T22:16:04.566966+00:00", "type": "league_result"}
+{"away_score": 14, "game_id": "2026_15_IND_TEN", "home_score": 20, "margin_home": 6, "recorded_at": "2026-12-20T22:16:04.566966+00:00", "type": "league_result"}
+{"away_score": 16, "game_id": "2026_15_JAX_HOU", "home_score": 10, "margin_home": -6, "recorded_at": "2026-12-20T22:16:04.566966+00:00", "type": "league_result"}
+{"away_score": 7, "game_id": "2026_15_MIA_GB", "home_score": 28, "margin_home": 21, "recorded_at": "2026-12-20T22:16:04.566966+00:00", "type": "league_result"}
+{"away_score": 32, "game_id": "2026_15_NO_TB", "home_score": 20, "margin_home": -12, "recorded_at": "2026-12-20T22:16:04.566966+00:00", "type": "league_result"}
