@@ -317,3 +317,4 @@
 {"away_score": 35, "game_id": "2026_15_NYJ_ARI", "home_score": 14, "margin_home": -21, "recorded_at": "2026-12-21T01:21:07.828894+00:00", "type": "league_result"}
 {"away_team": "NE", "game_id": "2026_15_NE_KC", "home_team": "KC", "kickoff_utc": "2026-12-22T01:15:00+00:00", "margin_home": 9.6, "model_version": "20261216-5e25267d", "p_elo_home": 0.6094, "p_home": 0.7669, "p_vegas_home": 0.7891, "predicted_at": "2026-12-21T01:21:07.828894+00:00", "season": 2026, "type": "league_prediction", "week": 15}
 {"away_score": 27, "game_id": "2026_15_DET_MIN", "home_score": 24, "margin_home": -3, "recorded_at": "2026-12-21T07:24:59.497509+00:00", "type": "league_result"}
+{"away_score": 23, "game_id": "2026_15_NE_KC", "home_score": 20, "margin_home": -3, "recorded_at": "2026-12-22T11:50:53.782169+00:00", "type": "league_result"}
