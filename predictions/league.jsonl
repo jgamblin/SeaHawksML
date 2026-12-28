@@ -345,3 +345,7 @@
 {"away_score": 22, "game_id": "2026_16_LAC_MIA", "home_score": 20, "margin_home": -2, "recorded_at": "2026-12-28T00:00:06.060717+00:00", "type": "league_result"}
 {"away_score": 0, "game_id": "2026_16_NE_NYJ", "home_score": 34, "margin_home": 34, "recorded_at": "2026-12-28T00:00:06.060717+00:00", "type": "league_result"}
 {"away_score": 26, "game_id": "2026_16_TB_ATL", "home_score": 9, "margin_home": -17, "recorded_at": "2026-12-28T00:00:06.060717+00:00", "type": "league_result"}
+{"away_score": 30, "game_id": "2026_16_JAX_DAL", "home_score": 24, "margin_home": -6, "recorded_at": "2026-12-28T05:59:14.542884+00:00", "type": "league_result"}
+{"away_score": 9, "game_id": "2026_16_SF_KC", "home_score": 20, "margin_home": 11, "recorded_at": "2026-12-28T05:59:14.542884+00:00", "type": "league_result"}
+{"away_score": 10, "game_id": "2026_16_TEN_LV", "home_score": 16, "margin_home": 6, "recorded_at": "2026-12-28T05:59:14.542884+00:00", "type": "league_result"}
+{"away_team": "NYG", "game_id": "2026_16_NYG_DET", "home_team": "DET", "kickoff_utc": "2026-12-29T01:15:00+00:00", "margin_home": 13.78, "model_version": "20261222-5e25267d", "p_elo_home": 0.7592, "p_home": 0.8523, "p_vegas_home": 0.6906, "predicted_at": "2026-12-28T05:59:14.542884+00:00", "season": 2026, "type": "league_prediction", "week": 16}
