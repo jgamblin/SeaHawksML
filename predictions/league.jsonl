@@ -349,3 +349,4 @@
 {"away_score": 9, "game_id": "2026_16_SF_KC", "home_score": 20, "margin_home": 11, "recorded_at": "2026-12-28T05:59:14.542884+00:00", "type": "league_result"}
 {"away_score": 10, "game_id": "2026_16_TEN_LV", "home_score": 16, "margin_home": 6, "recorded_at": "2026-12-28T05:59:14.542884+00:00", "type": "league_result"}
 {"away_team": "NYG", "game_id": "2026_16_NYG_DET", "home_team": "DET", "kickoff_utc": "2026-12-29T01:15:00+00:00", "margin_home": 13.78, "model_version": "20261222-5e25267d", "p_elo_home": 0.7592, "p_home": 0.8523, "p_vegas_home": 0.6906, "predicted_at": "2026-12-28T05:59:14.542884+00:00", "season": 2026, "type": "league_prediction", "week": 16}
+{"away_score": 10, "game_id": "2026_16_NYG_DET", "home_score": 17, "margin_home": 7, "recorded_at": "2026-12-29T07:44:10.350089+00:00", "type": "league_result"}
